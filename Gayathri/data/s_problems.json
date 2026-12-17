@@ -1,0 +1,47 @@
+[
+  {
+    "id": "S1",
+    "premises": [
+      {"form": "A", "subj": "street musicians", "pred": "own an instrument", "needs_are": false},
+      {"form": "A", "subj": "young guitarists", "pred": "street musicians", "needs_are": true}
+    ],
+    "hypothesis": {"form": "A", "subj": "young guitarists", "pred": "own an instrument", "needs_are": false},
+    "label": "entailment"
+  },
+  {
+    "id": "S2",
+    "premises": [
+      {"form": "E", "subj": "nurses", "pred": "eat beef", "needs_are": false},
+      {"form": "A", "subj": "new interns", "pred": "nurses", "needs_are": true}
+    ],
+    "hypothesis": {"form": "E", "subj": "new interns", "pred": "eat beef", "needs_are": false},
+    "label": "entailment"
+  },
+  {
+    "id": "S3",
+    "premises": [
+      {"form": "A", "subj": "painters", "pred": "own a dog", "needs_are": false},
+      {"form": "I", "subj": "students", "pred": "painters", "needs_are": true}
+    ],
+    "hypothesis": {"form": "I", "subj": "students", "pred": "own a dog", "needs_are": false},
+    "label": "entailment"
+  },
+  {
+    "id": "S4",
+    "premises": [
+      {"form": "E", "subj": "math teachers", "pred": "drive sports cars", "needs_are": false},
+      {"form": "I", "subj": "neighbours", "pred": "math teachers", "needs_are": true}
+    ],
+    "hypothesis": {"form": "O", "subj": "neighbours", "pred": "drive sports cars", "needs_are": false},
+    "label": "entailment"
+  },
+  {
+    "id": "S5",
+    "premises": [
+      {"form": "A", "subj": "weekend volunteers", "pred": "members of the rowing club", "needs_are": true},
+      {"form": "E", "subj": "foreign tourists", "pred": "members of the rowing club", "needs_are": true}
+    ],
+    "hypothesis": {"form": "E", "subj": "foreign tourists", "pred": "weekend volunteers", "needs_are": true},
+    "label": "entailment"
+  }
+]

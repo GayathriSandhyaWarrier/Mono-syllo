@@ -1,0 +1,221 @@
+specific,general,category,type
+dogs,animals,noun,lexical
+jump,move,verb,lexical
+eagles,birds,noun,lexical
+fly,move,verb,lexical
+horses,mammals,noun,lexical
+run,move,verb,lexical
+ants,insects,noun,lexical
+crawl,move,verb,lexical
+cars,vehicles,noun,lexical
+travel,move,verb,lexical
+pianists,musicians,noun,lexical
+perform music,make music,verb,lexical
+executive chefs,chefs,noun,modifier
+cook meals,prepare food,verb,lexical
+poets,writers,noun,lexical
+sprinters,runners,noun,lexical
+sprint,run,verb,lexical
+beagles,dogs,noun,lexical
+bark,make noise,verb,lexical
+oaks,trees,noun,lexical
+salmon,fish,noun,lexical
+swim,move,verb,lexical
+roses,flowers,noun,lexical
+engines,machines,noun,lexical
+teachers,people,noun,lexical
+speak,communicate,verb,lexical
+female teachers,teachers,noun,modifier
+sing loudly,sing,verb,modifier
+graduate students,students,noun,modifier
+play the violin beautifully,play an instrument,verb,lexical
+young dogs,dogs,noun,modifier
+chase small animals quickly,chase animals,verb,modifier
+electric cars,cars,noun,modifier
+travel long distances,travel,verb,modifier
+young birds,birds,noun,modifier
+build nests carefully,build nests,verb,modifier
+female doctors,doctors,noun,modifier
+examine patients thoroughly,examine patients,verb,modifier
+head chefs,chefs,noun,modifier
+prepare elaborate meals skillfully,prepare meals,verb,modifier
+professional athletes,athletes,noun,modifier
+run long distances quickly,run,verb,modifier
+senior teachers,teachers,noun,modifier
+grade final exams carefully,grade exams,verb,modifier
+house cats,cats,noun,modifier
+catch small rodents silently,catch rodents,verb,modifier
+young musicians,musicians,noun,modifier
+play string instruments beautifully,play instruments,verb,modifier
+union workers,workers,noun,modifier
+finish difficult tasks efficiently,finish tasks,verb,modifier
+experienced gardeners,gardeners,noun,modifier
+grow colorful flowers successfully,grow flowers,verb,modifier
+female pilots,pilots,noun,modifier
+fly commercial aircraft safely,fly aircraft,verb,modifier
+schoolchildren,children,noun,lexical
+read exciting stories aloud,read stories,verb,modifier
+roses,plants,noun,lexical
+robins,birds,noun,lexical
+bats,mammals,noun,lexical
+whales,mammals,noun,lexical
+mammals,vertebrates,noun,lexical
+sedans,cars,noun,lexical
+mountain bikes,bicycles,noun,modifier
+mystery novels,novels,noun,modifier
+science textbooks,textbooks,noun,modifier
+streams,rivers,noun,lexical
+highways,roads,noun,lexical
+rocky planets,planets,noun,modifier
+red dwarfs,stars,noun,lexical
+Siamese cats,cats,noun,modifier
+cakes,desserts,noun,lexical
+carrots,vegetables,noun,lexical
+hammers,tools,noun,lexical
+trucks,vehicles,noun,lexical
+violins,musical instruments,noun,lexical
+refrigerators,appliances,noun,lexical
+beetles,insects,noun,lexical
+snakes,reptiles,noun,lexical
+frogs,amphibians,noun,lexical
+young students,students,noun,modifier
+play string instruments,play instruments,verb,modifier
+small dogs,dogs,noun,modifier
+eat raw meat,eat food,verb,lexical
+rural doctors,doctors,noun,modifier
+prescribe antibiotics,prescribe medicine,verb,lexical
+migratory birds,birds,noun,modifier
+build elaborate nests,build nests,verb,modifier
+use gasoline,use fuel,verb,lexical
+junior employees,employees,noun,modifier
+work unpaid overtime,work overtime,verb,modifier
+take banned supplements,take supplements,verb,modifier
+preschool children,children,noun,modifier
+watch horror films,watch films,verb,modifier
+vegan chefs,chefs,noun,modifier
+prepare spicy meals,prepare meals,verb,modifier
+white flowers,flowers,noun,modifier
+produce strong scents,produce scents,verb,modifier
+old houses,houses,noun,modifier
+have stained-glass windows,have windows,verb,modifier
+prepaid phones,phones,noun,modifier
+make international calls,make calls,verb,modifier
+indoor cats,cats,noun,modifier
+chase mice,chase animals,verb,lexical
+young writers,writers,noun,modifier
+use technical words,use words,verb,modifier
+poodles,animals,noun,lexical
+eat beef,eat meat,verb,lexical
+sparrows,birds,noun,lexical
+eat beetles,eat insects,verb,lexical
+swim upstream,swim,verb,modifier
+violinists,musicians,noun,lexical
+play concertos,play music,verb,lexical
+chefs,cooks,noun,lexical
+bake bread,prepare food,verb,lexical
+nurses,healthcare workers,noun,lexical
+care for patients,care for people,verb,lexical
+oak trees,plants,noun,lexical
+produce acorns,produce seeds,verb,lexical
+bees,insects,noun,lexical
+pollinate flowers,pollinate plants,verb,lexical
+novels,books,noun,lexical
+contain dialogue,contain text,verb,lexical
+children,people,noun,lexical
+ride bicycles,travel,verb,lexical
+wolves,animals,noun,lexical
+hunt deer,hunt animals,verb,lexical
+firefighters,workers,noun,lexical
+rescue people,help people,verb,lexical
+play the violin,play an instrument,verb,lexical
+chase squirrels quickly,chase animals,verb,lexical
+experienced doctors,doctors,noun,modifier
+treat serious illnesses,treat illnesses,verb,modifier
+red cars,cars,noun,modifier
+run marathons quickly,run,verb,lexical
+young children,children,noun,modifier
+read exciting stories,read stories,verb,modifier
+white roses,roses,noun,modifier
+produce sweet scents,produce scents,verb,modifier
+have large windows,have windows,verb,modifier
+catch small mice,catch animals,verb,lexical
+novice gardeners,gardeners,noun,modifier
+grow colorful flowers,grow flowers,verb,modifier
+skilled musicians,musicians,noun,modifier
+perform classical music beautifully,perform music,verb,modifier
+puppies,dogs,noun,lexical
+house pets,pets,noun,modifier
+kittens,cats,noun,lexical
+fruits,foods,noun,lexical
+oranges,citrus fruits,noun,lexical
+birds,animals,noun,lexical
+robins,songbirds,noun,lexical
+electric cars,electric vehicles,noun,lexical
+detective novels,mysteries,noun,lexical
+toy poodles,poodles,noun,modifier
+vegetables,foods,noun,lexical
+carrots,root vegetables,noun,lexical
+mammals,animals,noun,lexical
+apes,primates,noun,lexical
+books,publications,noun,lexical
+chairs,furniture items,noun,lexical
+ergonomic office chairs,office chairs,noun,modifier
+insects,animals,noun,lexical
+ladybugs,beetles,noun,lexical
+fish,animals,noun,lexical
+sockeye salmon,salmon,noun,modifier
+trees,plants,noun,lexical
+red oaks,oaks,noun,modifier
+professional musicians,musicians,noun,modifier
+professional singers,singers,noun,modifier
+pediatric surgeons,surgeons,noun,modifier
+apex predators,predators,noun,modifier
+old cars,cars,noun,modifier
+luxury sports cars,luxury vehicles,noun,lexical
+fluent readers,readers,noun,modifier
+rural hospitals,hospitals,noun,modifier
+university teaching hospitals,teaching hospitals,noun,modifier
+amateur athletes,athletes,noun,modifier
+professional football players,professionals,noun,lexical
+tropical plants,plants,noun,modifier
+tropical flowering plants,flowering plants,noun,modifier
+handmade chairs,chairs,noun,modifier
+valuable antiques,antiques,noun,modifier
+red apples,apples,noun,modifier
+certified organic apples,organic apples,noun,modifier
+early trains,trains,noun,modifier
+express passenger trains,passenger trains,noun,modifier
+female actors,actors,noun,modifier
+Oscar winners,award winners,noun,lexical
+new books,books,noun,modifier
+college textbooks,textbooks,noun,modifier
+street musicians,musicians,noun,modifier
+own a violin,own an instrument,verb,lexical
+young guitarists,guitarists,noun,modifier
+talented street musicians,street musicians,noun,modifier
+night-shift nurses,nurses,noun,modifier
+new interns,interns,noun,modifier
+night-shift nurses in the cardiology unit,night-shift nurses,noun,modifier
+painters,artists,noun,lexical
+own a poodle,own a dog,verb,lexical
+art students,students,noun,modifier
+landscape painters,painters,noun,modifier
+math teachers,teachers,noun,modifier
+drive sports cars,drive cars,verb,modifier
+elderly neighbours,neighbours,noun,modifier
+experienced math teachers,math teachers,noun,modifier
+weekend volunteers,volunteers,noun,modifier
+senior members of the rowing club,members of the rowing club,noun,modifier
+foreign tourists,tourists,noun,modifier
+members of the rowing club,club members,noun,modifier
+own an instrument,own something,verb,lexical
+young jazz guitarists,young guitarists,noun,modifier
+guitarists,musicians,noun,lexical
+eat steak,eat beef,verb,lexical
+new medical interns,new interns,noun,modifier
+own a dog,own a pet,verb,lexical
+students,people,noun,lexical
+drive red sports cars,drive sports cars,verb,modifier
+neighbours,people,noun,lexical
+young weekend volunteers,weekend volunteers,noun,modifier
+young foreign tourists,foreign tourists,noun,modifier
