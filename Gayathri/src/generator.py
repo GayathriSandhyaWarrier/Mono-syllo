@@ -137,7 +137,7 @@ def save_jsonl(problems, path):
         for problem in problems:
             f.write(json.dumps(problem) + '\n')
 
-def make_neutral(problem):
+def make_non_entailment(problem):
     found = False
     copy_problem = copy.deepcopy(problem)
     slots = [(0, "subj"), (0, "pred"), (1, "subj"), (1, "pred")]
@@ -155,18 +155,18 @@ def make_neutral(problem):
     copy_problem["hypothesis_text"] = build_sentence(copy_problem["hypothesis"])
     return copy_problem
 
-def generate_all_neutral(data):
-    all_neutral = []
+def generate_all_non_entailment(data):
+    all_non_entailment = []
     for problem in data:
         ids = []
         tries = 0
         while len(ids) < 4 and tries < 50:
-            n = make_neutral(problem)
+            n = make_non_entailment(problem)
             tries += 1
             if n is not None and n["id"] not in ids:
                 ids.append(n["id"])
-                all_neutral.append(n)
-    return all_neutral
+                all_non_entailment.append(n)
+    return all_non_entailment
 
-all_problems = all_sm + generate_all_neutral(data)
+all_problems = all_sm + generate_all_non_entailment(data)
 save_jsonl(all_problems, '../data/sm_problems.jsonl')
