@@ -60,6 +60,7 @@ def more_specific(term):
             specific.append(row["specific"])
     return specific
 
+#function to swap subj or pred 
 def swap_slot(problem, premise_index, slot, wrong=False):
     premise = problem["premises"][premise_index]
     if slot == "subj":
@@ -98,6 +99,7 @@ def swap_slot(problem, premise_index, slot, wrong=False):
 #print(swap_slot(new_problem, 0, "subj"))
 #print_problems([new_problem])
 
+#function to make sm problems
 def make_sm(problem, k):
     copy_problem = copy.deepcopy(problem)
     slots = [(0, "subj"), (0, "pred"), (1, "subj"), (1, "pred")]
@@ -137,6 +139,7 @@ def save_jsonl(problems, path):
         for problem in problems:
             f.write(json.dumps(problem) + '\n')
 
+#function to make non-entailment problems
 def make_non_entailment(problem):
     found = False
     copy_problem = copy.deepcopy(problem)
